@@ -1,1 +1,1 @@
-Welcome to the ErdbeerbaerGuiLib wiki!
+https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/wiki/Documentation
