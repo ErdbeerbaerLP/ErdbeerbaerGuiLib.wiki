@@ -123,3 +123,6 @@ public class ExampleGUI extends BetterGuiScreen{
 }
 ```
 Now you can simply open it by using `Minecraft.getMinecraft().displayGuiScreen(new ExampleGUI("Example"));`
+
+
+You can see an example [here](https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/blob/master/src/main/java/de/erdbeerbaerlp/guilib/ExampleGUI.java) (view it ingame by opening the config menu of this mod)
