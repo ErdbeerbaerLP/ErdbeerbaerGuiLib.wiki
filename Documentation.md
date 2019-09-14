@@ -8,13 +8,13 @@ repositories {
 2. Add the library
 ```gradle
 dependencies {
-       deobfCompile 'com.github.ErdbeerbaerLP:ErdbeerbaerGuiLib:0.1.0'
+       deobfCompile 'com.github.ErdbeerbaerLP:ErdbeerbaerGuiLib:0.1.1'
 }
 ```
 3. Re-run `gradlew setupDecompWorkspace`
 4. Depend on the mod
 ```java
-@Mod(modid=YOURMODID, dependencies = "required-after-client:eguilib@0.1.0")
+@Mod(modid=YOURMODID, dependencies = "required-after-client:eguilib@0.1.1")
 public class YourMod{
 //YourCode
 }
