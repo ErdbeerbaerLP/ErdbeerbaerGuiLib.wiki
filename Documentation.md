@@ -8,22 +8,24 @@ repositories {
 2. Add the library
 ```gradle
 dependencies {
-       deobfCompile 'com.github.ErdbeerbaerLP:ErdbeerbaerGuiLib:0.1.1'
+       deobfCompile 'com.github.ErdbeerbaerLP:ErdbeerbaerGuiLib:1.0.0'
 }
 ```
-3. Re-run `gradlew setupDecompWorkspace`
-4. Depend on the mod
-```java
-@Mod(modid=YOURMODID, dependencies = "required-after-client:eguilib@0.1.1")
-public class YourMod{
-//YourCode
-}
+3. Refresh Gradle
+4. Depend on the mod in your mods.toml file
+```toml
+[[dependencies.yourmodid]]
+    modId="eguilib"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="NONE"
+    side="CLIENT"
 ```
 
 ### Getting started
 To create an GUI, your class must extend `BetterGuiScreen` and implement all methods
 ```java
-public class ExampleGUI extends BetterGuiScreen{
+public class ExampleGUI extends ExtendedScreen{
     @Override
     public void buildGui() {
         
@@ -46,7 +48,7 @@ Now you can start adding components to it.
 
 You can do it by creating fields for every component and **initialize it in buildGui()** (it **won´t** work in the constructor or in the field!)
 ```java
-public class ExampleGUI extends BetterGuiScreen{
+public class ExampleGUI extends ExtendedScreen{
     private Label lbl;
     @Override
     public void buildGui() {
@@ -69,7 +71,7 @@ public class ExampleGUI extends BetterGuiScreen{
 ```
 You can also have the gui move the component automatically depending on your screen size. For that simply set the position of the component in updateGui()
 ```java
-public class ExampleGUI extends BetterGuiScreen{
+public class ExampleGUI extends ExtendedScreen{
     private Label lbl;
     @Override
     public void buildGui() {
@@ -94,7 +96,7 @@ public class ExampleGUI extends BetterGuiScreen{
 If you need an custom constructor, add it like this
 (**Note: You can´t use the fields in buildGui()**)
 ```java
-public class ExampleGUI extends BetterGuiScreen{
+public class ExampleGUI extends ExtendedScreen{
     private final String example;
     private Label lbl;
     public ExampleGUI(String text){
@@ -122,7 +124,7 @@ public class ExampleGUI extends BetterGuiScreen{
     }
 }
 ```
-Now you can simply open it by using `Minecraft.getMinecraft().displayGuiScreen(new ExampleGUI("Example"));`
+Now you can simply open it by using `Minecraft.getInstance().displayGuiScreen(new ExampleGUI("Example"));`
 
 
-You can see an example [here](https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/blob/master/src/main/java/de/erdbeerbaerlp/guilib/ExampleGUI.java) (view it ingame by opening the config menu of this mod)
+You can see an example with all components [here](https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/blob/1.15/src/main/java/de/erdbeerbaerlp/guilib/ExampleGUI.java) (view it ingame by opening the config menu of this mod)
