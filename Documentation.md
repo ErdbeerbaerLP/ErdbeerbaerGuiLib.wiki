@@ -23,7 +23,7 @@ dependencies {
 ```
 
 ### Getting started
-To create an GUI, your class must extend `BetterGuiScreen` and implement all methods
+To create an GUI, your class must extend `ExtendedScreen` and implement all methods
 ```java
 public class ExampleGUI extends ExtendedScreen{
     @Override
