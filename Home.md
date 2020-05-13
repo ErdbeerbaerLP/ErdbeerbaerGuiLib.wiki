@@ -1,1 +1,1 @@
-https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/wiki/Documentation
+https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/wiki/Getting-Started
