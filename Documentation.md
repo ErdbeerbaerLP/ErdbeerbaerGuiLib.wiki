@@ -17,7 +17,7 @@ dependencies {
 [[dependencies.yourmodid]]
     modId="eguilib"
     mandatory=true
-    versionRange="[1.0.0,)"
+    versionRange="[1.0.1,)"
     ordering="NONE"
     side="CLIENT"
 ```
