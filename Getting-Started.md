@@ -8,7 +8,7 @@ repositories {
 2. Add the library
 ```gradle
 dependencies {
-       deobfCompile 'com.github.ErdbeerbaerLP:ErdbeerbaerGuiLib:1.0.1'
+       compile 'com.github.ErdbeerbaerLP:ErdbeerbaerGuiLib:1.0.1'
 }
 ```
 3. Refresh Gradle
