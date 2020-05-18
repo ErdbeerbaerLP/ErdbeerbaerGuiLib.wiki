@@ -1,14 +1,17 @@
 ### Installation
-1. Add the Jitpack repository to your build.gradle
+1. Add the CurseForge maven repository to your build.gradle
 ```gradle
 repositories {
-	maven { url 'https://jitpack.io' }
+    maven {
+        name = "CurseForge"
+        url = "https://minecraft.curseforge.com/api/maven/"
+    }
 }
 ```
 2. Add the library
 ```gradle
 dependencies {
-       compile 'com.github.ErdbeerbaerLP:ErdbeerbaerGuiLib:1.0.1'
+       compile 'eguilib:eguilib:1.0.1:1.15'  // eguilib:eguilib:VERSION:MCVERSION
 }
 ```
 3. Refresh Gradle
