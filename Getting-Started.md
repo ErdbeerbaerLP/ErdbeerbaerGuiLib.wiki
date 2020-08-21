@@ -11,7 +11,7 @@ repositories {
 2. Add the library
 ```gradle
 dependencies {
-       compile 'eguilib:eguilib:1.0.1:1.15'  // eguilib:eguilib:VERSION:MCVERSION
+       compile 'eguilib:eguilib:1.0.3:1.16'  // eguilib:eguilib:VERSION:MCVERSION
 }
 ```
 3. Refresh Gradle
