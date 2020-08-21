@@ -130,4 +130,4 @@ public class ExampleGUI extends ExtendedScreen{
 Now you can simply open it by using `Minecraft.getInstance().displayGuiScreen(new ExampleGUI("Example"));`
 
 
-You can see an example with all components [here](https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/blob/1.15/src/main/java/de/erdbeerbaerlp/guilib/ExampleGUI.java) (view it ingame by opening the config menu of this mod)
+You can see an example with all components [here](https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/blob/1.16/src/main/java/de/erdbeerbaerlp/guilib/ExampleGUI.java) (view it ingame by opening the config menu of this mod)
