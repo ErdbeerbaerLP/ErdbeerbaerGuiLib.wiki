@@ -1,16 +1,9 @@
-To add an Config GUI to the modlist, you let your Mod's main class implement IHasConfigGUI with the getConfigGUI method.
-
-This is an working example of that:
-
+To add an Config GUI to the modlist, run this in your ClientSetup:
 ```java
-@Mod("mymodid")
-public class MyModClass implements IHasConfigGUI{
-    public MyModClass(){
-
-    }
-    @Override
-    public Screen getConfigGUI(final Screen modList) {
-        return new ExampleGUI(modList);
-    }
-}
+    private void clientSetup(final FMLClientSetupEvent event) {
+        ModLoadingContext.get().registerExtensionPoint(ConfigGuiHandler.ConfigGuiFactory.class,
+                () -> new ConfigGuiHandler.ConfigGuiFactory((mc, screen) -> {
+                    return new ConfigGui(screen);
+                }));
+   }
 ```
