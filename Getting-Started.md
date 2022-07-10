@@ -2,16 +2,13 @@
 1. Add the CurseForge maven repository to your build.gradle
 ```gradle
 repositories {
-    maven {
-        name = "CurseForge"
-        url = "https://minecraft.curseforge.com/api/maven/"
-    }
+    maven { url "https://repo.erdbeerbaerlp.de/repository/maven-public/" }
 }
 ```
 2. Add the library
 ```gradle
 dependencies {
-       compile 'eguilib:eguilib:1.0.3:1.16'  // eguilib:eguilib:VERSION:MCVERSION
+        compileOnly('de.erdbeerbaerlp:guilib:2.0.2')
 }
 ```
 3. Refresh Gradle
@@ -20,7 +17,7 @@ dependencies {
 [[dependencies.yourmodid]]
     modId="eguilib"
     mandatory=true
-    versionRange="[1.0.4,)"
+    versionRange="[2.0.2,)"
     ordering="NONE"
     side="CLIENT"
 ```
@@ -127,7 +124,7 @@ public class ExampleGUI extends ExtendedScreen{
     }
 }
 ```
-Now you can simply open it by using `Minecraft.getInstance().displayGuiScreen(new ExampleGUI("Example"));`
+Now you can simply open it by using `Minecraft.getInstance().setScreen(new ExampleGUI("Example"));`
 
 
-You can see an example with all components [here](https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/blob/1.16/src/main/java/de/erdbeerbaerlp/guilib/ExampleGUI.java) (view it ingame by opening the config menu of this mod)
+You can see an example with all components [here](https://github.com/ErdbeerbaerLP/ErdbeerbaerGuiLib/blob/1.19/src/main/java/de/erdbeerbaerlp/guilib/ExampleGUI.java) (view it ingame by opening the config menu of this mod)
